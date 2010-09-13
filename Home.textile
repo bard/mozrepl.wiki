@@ -38,10 +38,6 @@ h2. Hacking & customizing
 * [[Custom interactors]], an introduction
 * [[Custom interactors library]]
 
-h2. How to uninstall
-
-(IMPORTANT)
-(Please someone enter instructions on how to uninstall MozRepl from Mozilla Firefox. Thank you.)
 
 h2. Related work
 
