@@ -57,3 +57,9 @@ h2. Scope sneaking
 h2. Surfacing
 
 [TODO]
+
+h2. Auto-re-entering
+
+When the browser reloads the page, the repl will return to its creation context since the page it's working on disappears. If you want it to automatically re-enter the page, you can redefine the home function:
+
+<pre><code>repl.home = function() { return this.enter(this._creationContext.content); }</code></pre>
