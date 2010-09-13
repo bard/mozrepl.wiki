@@ -87,5 +87,5 @@ statusBar: {…}, ...}
 </code>
 </pre>
 
-You can also make a custom interactor the default one by setting the @extensions.mozrepl.defaultInteractor@ to the interactor name.
+You can also make a custom interactor the default one by setting the @extensions.mozrepl.defaultInteractor@ to the interactor name, e.g. "inspect".
 
