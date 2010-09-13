@@ -1,4 +1,4 @@
-h2. Usage:
+h2. Usage
 
 <pre>
 <code>
@@ -8,7 +8,7 @@ h2. Usage:
 </code>
 </pre>
 
-h2. Code:
+h2. Code
 
 <pre>
 <code>
