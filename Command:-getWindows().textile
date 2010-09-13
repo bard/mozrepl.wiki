@@ -15,9 +15,11 @@ function getWindows() {
         .getService(Ci.nsIWindowMediator).getEnumerator('');
     var windows = [];
     while(windowEnum.hasMoreElements())
-        windows.push(windowEnum.getNext())
+        windows.push(windowEnum.getNext());
 
     return windows;
 }
 </code>
 </pre>
+
+This function will cause the REPL to throw an error if you try to pass the resulting array back directly, but getWindows()[i] and getWindows().length work fine.
