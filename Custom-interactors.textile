@@ -96,10 +96,3 @@ h2. Caveats
 
 The current implementation is experimental, it can (and will) change.
 
-
-h2. Where to go from here?
-
-* An HTTP server to explore Firefox internals (a browser browsing itself... you need a Lisper at heart to come up with this stuff)
-* A JSON-RPC or XML-RPC server to drive Firefox without JavaScript
-* A text adventure
-* Happy brainstorming ;)
