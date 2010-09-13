@@ -1,4 +1,3 @@
-
 h2. Usage:
 
 <pre>
@@ -14,14 +13,17 @@ h2. Code:
 <pre>
 <code>
 function grab() {
-   var result = {};
-   var grabber = function(event) {
-       result.event = event;
-       event.stopPropagation();
-       document.removeEventListener('click', grabber, true);
-   };
-   document.addEventListener('click', grabber, true);
-   return result;
+    var document = this._workContext.document;
+    if(!document)
+        throw new Error('No document around.');
+    var result = {};
+    var grabber = function(event) {
+        result.event = event;
+        event.stopPropagation();
+        document.removeEventListener('click', grabber, true);
+    };
+    document.addEventListener('click', grabber, true);
+    return result;
 }
 </code>
 </pre>
