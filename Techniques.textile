@@ -1,6 +1,54 @@
 h2. Breadcrumbs
 
-[TODO]
+When printf-debugging objects from a function we often run the function repeatedly and each time look at a different aspect of the object.
+
+<pre>
+<code>
+// first run...
+function foo(xulElement) {
+    // ...
+    alert('local name: ' + xulElement.localName);
+    // ...
+}
+
+// ooops! the alert only shows us 'local name: ' and nothing after it,
+// meaning that xulElement.localName is undefined.  what is
+// xulElement, then?
+
+// second run...
+function foo(xulElement) {
+    // ...
+    alert('xul element: ' + xulElement);
+    // ...
+}
+</code>
+</pre>
+
+This quickly gets time-consuming if getting to run @foo()@ again requires a restart and lots of setup.  Instead, do:
+
+<pre>
+<code>
+function foo(xulElement) {
+    // ...
+    top.el = xulElement;
+    // ...
+}
+</code>
+</pre>
+
+Then from MozRepl prompt:
+
+<pre>
+<code>
+repl> repl.print(top.el.localName);
+
+repl> // previous command shows nothing, meaning localName is undefined
+repl> top.el
+"btnSave"
+</code>
+</pre>
+
+Ooops!  Looks like someone passed an id instead of an element.
 
 h2. Scope sneaking
 
