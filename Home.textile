@@ -46,7 +46,7 @@ h2. Related work
 * "Fresno":http://hyperstruct.net/2007/7/3/grep-the-web-with-fresno-a-command-line-for-firefox - Command-line access to MozRepl
 * "Pluggable Perl Interface":http://search.cpan.org/dist/MozRepl/
 * "MozRepl::RemoteObject":http://search.cpan.org/dist/MozRepl-RemoteObject/ - Treat Javascript objects like Perl objects
-* "WWW::Mechanize::FireFox":http://search.cpan.org/dist/WWW-Mechanize-FireFox/ - Web automation with FireFox driven through Perl
+* "WWW::Mechanize::FireFox":http://search.cpan.org/dist/WWW-Mechanize-Firefox/ - Web automation with FireFox driven through Perl
 * ".NET MozRepl connector":http://www.codeplex.com/mozReplConnector
 * "JsShellServer":https://trac.acceleration.net/JsShellServer - A similar way to connect to Firefox
 * "Web Application Attack and Audit Framework":http://w3af.sourceforge.net/ - Apparently uses MozRepl
