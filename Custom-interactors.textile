@@ -21,7 +21,7 @@ Create a file (e.g. @/home/user/.mozrepl.js@), copy and paste the content below,
     
             switch(command) {
             case 'q':
-                repl.setInteractor('javascript');
+                repl.popInteractor(); // returns to previous interactor
                 break;
     
             case 'l':
@@ -63,7 +63,7 @@ Connect to the REPL and test it:
 
 <pre>
 <code>
-    repl> repl.setInteractor('inspect')
+    repl> repl.pushInteractor('inspect')
     Location: [object ChromeWindow] — {repl: {…}, NS_ASSERT: function() {…}, 
 location: {…}, PluralForm: {…}, DownloadUtils: {…}, __SSi: "window1222382445235", 
 statusBar: {…}, ...}
