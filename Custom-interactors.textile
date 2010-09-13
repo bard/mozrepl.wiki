@@ -89,3 +89,10 @@ statusBar: {…}, ...}
 
 You can also make a custom interactor the default one by setting the @extensions.mozrepl.defaultInteractor@ to the interactor name, e.g. "inspect".
 
+
+h3. Where to go from here?
+
+* An HTTP server to explore Firefox internals (a browser browsing itself... you need a Lisper at heart to come up with this stuff)
+* A JSON-RPC or XML-RPC server to drive Firefox without JavaScript
+* A text adventure
+* Happy brainstorming ;)
