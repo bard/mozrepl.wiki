@@ -1,6 +1,6 @@
-By default, MozRepl listens for JavaScript code, evaluates it, and returns results of the evaluation.
+By default, MozRepl listens for JavaScript code, evaluates it, and prints the result of the evaluation.
 
-An experimental feature allows you to replace this scheme with your own, so that you can listen for any kind of input and return results in any format, while still operating inside the XUL application and the @repl@ object.
+An experimental feature allows you to replace this scheme with your own, so that you can listen for any kind of input and return results in any format you want, while still operating inside the XUL application and the @repl@ object.
 
 As a simple, incomplete example, try creating a file (e.g. @/home/user/.mozrepl.js@) with the following content, and then setting @extensions.mozrepl.initUrl@ to the file uir (@file:///home/user/.mozrepl.js@).
 
