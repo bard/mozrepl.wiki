@@ -19,10 +19,3 @@ or: (restart will be necessary)
 user_pref('extensions.mozrepl.autoStart', true);
 </code>
 </pre>
-
-or run once from the command line:
-<pre>
-<code>
-conkeror -repl
-</code>
-</pre>
