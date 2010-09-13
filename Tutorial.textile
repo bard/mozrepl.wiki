@@ -15,11 +15,11 @@ After connection you'll be in the context of the browser window (*not* the web p
 </code>
 </pre>
 
-Typing @title@ will be equivalent to typing @window.title@:
+Typing @document.title@ will be equivalent to typing @window.document.title@:
 
 <pre>
 <code>
-  repl> title
+  repl> document.title
     Firefox
 </code>
 </pre>
@@ -28,7 +28,7 @@ You can modify what you see around. The following changes the window title and h
 
 <pre>
 <code>
-  repl> title = 'REPL-powered Firefox'
+  repl> document.title = 'REPL-powered Firefox'
     REPL-powered Firefox
   repl> document.getElementById('toolbar-menubar').hidden = true
     true
