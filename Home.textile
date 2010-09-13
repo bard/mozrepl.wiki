@@ -3,6 +3,7 @@ h2. How to use
 * [[Starting the REPL]]
 * [[Tutorial]]
 * [[Troubleshooting]]
+* [[Techniques]]
 
 h2. Platform and IDE integration
 
