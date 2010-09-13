@@ -47,3 +47,4 @@ h2. Related work
 * "JsShellServer":https://trac.acceleration.net/JsShellServer - A similar way to connect to Firefox
 * "Interactive HTML development in Emacs":http://people.internetconnection.net/2009/02/interactive-html-development-in-emacs/ - Refresh an HTML a page in firefox as you type it in Emacs
 * "Web Application Attack and Audit Framework":http://w3af.sourceforge.net/ - Apparently uses MozRepl
+* "Controlling Firefox 3 from Emacs using a moz-repl interface":http://www.youtube.com/watch?v=v78HRi-J2ek - YouTube video
