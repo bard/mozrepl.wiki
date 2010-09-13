@@ -1,0 +1,34 @@
+Download "chrome://mozrepl/content/javascript.el":chrome://mozlab/content/mozrepl/javascript.el and 
+"chrome://mozrepl/content/moz.el":chrome://mozrepl/content/moz.el and place them somewhere in Emacs' @load-path@.
+
+moz.el contains a major mode for direct interaction in a buffer (as with telnet) and a minor mode for sending code portions or whole files from other buffers.
+
+Add this to your @.emacs@ file:
+
+<pre>
+<code>
+(autoload 'moz-minor-mode "moz" "Mozilla Minor and Inferior Mozilla Modes" t)
+
+(add-hook 'javascript-mode-hook 'java-custom-setup)
+(defun javascript-custom-setup ()
+  (moz-minor-mode 1))
+</code>
+</pre>
+
+Restart Emacs, and every time you open a Javascript file, you will now
+have the following keybindings available:
+
+* @C-c C-s@: open a MozRepl interaction buffer and switch to it
+* @C-c C-l@: save the current buffer and load it in MozRepl
+* @C-M-x@: send the current function (as recognized by @c-mark-function@) to MozRepl
+* @C-c C-c@: send the current function to MozRepl and switch to the interaction buffer
+* @C-c C-r@: send the current region to MozRepl
+
+In the interaction buffer:
+
+* @C-c c@: insert the current name of the REPL plus the dot operator (usually @repl.@)
+
+h2. Tips & tricks
+
+The "predictive abbreviation mode":http://homepages.cs.ncl.ac.uk/phillip.lord/download/emacs/pabbrev.el 
+is very handy when working in Javascript source buffers.
