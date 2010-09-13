@@ -7,3 +7,4 @@
 * [[Troubleshooting]]
 * [[Related work]]
 * [[Extra commands library]]
+* [[Custom interactors]]
