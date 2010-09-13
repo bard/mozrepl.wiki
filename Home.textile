@@ -1,11 +1,21 @@
+h2. How to use
+
 * [[Starting the REPL]]
 * [[Tutorial]]
+* [[Troubleshooting]]
+
+h2. Platform and IDE integration
+
 * [[Use with Conkeror]]
 * [[Use with XULRunner]]
 * [[Emacs integration]]
-* [[Troubleshooting]]
-* [[Related work]]
+
+h2. Hacking & customizing
 
 * [[Custom commands]]
 ** [[Custom commands library]]
 * [[Custom interactors]]
+
+h2. Misc
+
+* [[Related work]]
