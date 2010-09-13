@@ -1,6 +1,8 @@
 Download "javascript.el":http://github.com/bard/mozrepl/tree/master/chrome%2Fcontent%2Fjavascript.el?raw=true and 
 "moz.el":http://github.com/bard/mozrepl/tree/master/chrome%2Fcontent%2Fmoz.el?raw=true and place them somewhere in Emacs' @load-path@.  Alternatively, place them in any directory (e.g. "/home/user/emacsfiles") then add that directory to the @load-path@, as follows:
 
+*Update*: We're now including also "espresso.el":http://github.com/bard/mozrepl/blob/master/chrome/content/espresso.el?raw=true, an improved version of javascript.el.  See below for instructions.  Barring problems, espresso.el will replace javascript.el in the near future.
+
 <pre>
 <code>
     (add-to-list 'load-path "/home/user/emacsfiles")
@@ -20,6 +22,19 @@ Add this to your @.emacs@ file:
       (moz-minor-mode 1))
 </code>
 </pre>
+
+Or if you're trying espresso.el, add this:
+
+<pre>
+<code>
+    (autoload 'moz-minor-mode "moz" "Mozilla Minor and Inferior Mozilla Modes" t)
+
+    (add-hook 'espresso-mode-hook 'espresso-custom-setup)
+    (defun espresso-custom-setup ()
+      (moz-minor-mode 1))
+</code>
+</pre>
+
 
 Restart Emacs, and every time you open a Javascript file, you will now
 have the following keybindings available:
