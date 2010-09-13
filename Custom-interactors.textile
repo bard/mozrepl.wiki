@@ -60,7 +60,7 @@ Create a file (e.g. @/home/user/.mozrepl.js@), copy and paste the content below,
 </code>
 </pre>
 
-Then connect to the REPL and try the following:
+Connect to the REPL and test it:
 
 <pre>
 <code>
