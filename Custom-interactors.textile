@@ -87,9 +87,13 @@ statusBar: {…}, ...}
 </code>
 </pre>
 
-You can also make a custom interactor the default one by setting the @extensions.mozrepl.defaultInteractor@ to the interactor name, e.g. "inspect".
 
-Two important things to keep in mind:
+h2. Default interactor
+
+You can also make a custom interactor the default one by setting the @extensions.mozrepl.defaultInteractor@ to the interactor name, e.g. "inspect".  By default this is "javascript".
+
+
+h2. Caveats
 
 # Interactors' methods get executed in the context of the @repl@ object!  This means you can access all its other methods via @this.meth()@ (e.g.@this.print()@, @this._prompt()@) but it also means that you can mess with its internal state. Careful!
 # The current implementation is experimental, it can --  and probably will -- change.
