@@ -1,3 +1,5 @@
+h2. None of this seems to work anymore.
+
 To use MozRepl in "Conkeror":http://conkeror.org/ , add the following to your .conkerorrc:
 
 <pre>
