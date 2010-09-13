@@ -37,6 +37,9 @@ h2. Hacking & customizing
 * [[Custom interactors library]]
 
 
-h2. Misc
+h2. Related work
 
-* [[Related work]]
+* "Fresno":http://hyperstruct.net/2007/7/3/grep-the-web-with-fresno-a-command-line-for-firefox - Command-line access to MozRepl
+* "Pluggable Perl Interface":http://search.cpan.org/dist/MozRepl/
+* ".NET MozRepl connector":http://www.codeplex.com/mozReplConnector
+* "JsShellServer":https://trac.acceleration.net/JsShellServer
