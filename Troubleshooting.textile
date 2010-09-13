@@ -20,8 +20,5 @@ MozRepl: Exception: [Exception... "Component returned failure code: 0x80004005 (
 </pre>
 
 You can also try to diagnose what other program is using MozRepl's default port:
-<pre>
-<code>
-lsof | grep 4242
-</code>
-</pre>
+
+bc. lsof | grep 4242
