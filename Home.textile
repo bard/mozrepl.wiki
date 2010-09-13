@@ -4,7 +4,7 @@ MozRepl lets you program Firefox and other Mozilla-based applications _from the 
 
 h2. Download
 
-* "XPI Package":http://repo.hyperstruct.net/mozrepl/devel/mozrepl.xpi, development branch
+* "mozrepl.xpi":http://repo.hyperstruct.net/mozrepl/devel/mozrepl.xpi, development branch
 
 
 h2. How to use
