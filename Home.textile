@@ -41,7 +41,7 @@ h2. Hacking & customizing
 h2. How to uninstall
 
 (IMPORTANT)
-(Please someone enter instructions on how to uninstall from Mozilla Firefox. Thank you.)
+(Please someone enter instructions on how to uninstall MozRepl from Mozilla Firefox. Thank you.)
 
 h2. Related work
 
