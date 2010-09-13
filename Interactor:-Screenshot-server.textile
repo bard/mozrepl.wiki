@@ -29,8 +29,17 @@ defineInteractor('screenshot', {
         var browser = tabbrowser.getBrowserForTab(tab); // tab.linkedBrowser ?
 
         browser.addEventListener('load', function() {
-            canvas.getContext('2d').drawWindow(
-                browser.contentWindow, 0, 0, 600, 400, 'rgb(255,255,255)');
+            var win = browser.contentWindow;
+            var width = win.document.width;
+            var height = win.document.height;
+            canvas.width = width;
+            canvas.height = height;
+            var ctx = canvas.getContext('2d');
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            ctx.save();
+            ctx.scale(1.0, 1.0);
+            ctx.drawWindow(win, 0, 0, width, height, 'rgb(255,255,255)');
+            ctx.restore();
 
             repl.onOutput('HTTP/1.1 200 OK\r\n' +
                           'Content-Type: image/png\r\n' +
