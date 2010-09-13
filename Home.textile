@@ -1,6 +1,6 @@
 !http://repo.hyperstruct.net/mozrepl/mozrepl.png!
 
-MozRepl lets you program Firefox and other Mozilla-based applications _from the inside_.  Curious? "See how":http://hyperstruct.net/files/mozrepl.swf.
+MozRepl lets you program Firefox and other Mozilla-based applications _from the inside_.  Curious? "See how":http://www.youtube.com/watch?v=5RSnHN6S52c.
 
 h2. Installation
 
