@@ -1,0 +1,27 @@
+
+h2. Usage:
+
+<pre>
+<code>
+    repl> var res = repl.grab();
+    repl> /* click an element in the browser... */
+    repl> alert(res.event.target);
+</code>
+</pre>
+
+h2. Code:
+
+<pre>
+<code>
+function grab() {
+   var result = {};
+   var grabber = function(event) {
+       result.event = event;
+       event.stopPropagation();
+       document.removeEventListener('click', grabber, true);
+   };
+   document.addEventListener('click', grabber, true);
+   return result;
+}
+</code>
+</pre>
