@@ -1,0 +1,21 @@
+h2. Usage
+
+<pre>
+<code>
+    repl> var windows = repl.getWindows()
+</code>
+</pre>
+
+h2. Code
+
+<pre>
+<code>
+var wm = Components.classes["@mozilla.org/appshell/window-mediator;1"]
+                   .getService(Components.interfaces.nsIWindowMediator);
+var enumerator = wm.getEnumerator(type);
+while(enumerator.hasMoreElements()) {
+  var win = enumerator.getNext();
+  // |win| is [Object ChromeWindow] (just like |window|), do something with it
+}
+</code>
+</pre>
