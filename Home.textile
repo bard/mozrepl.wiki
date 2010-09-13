@@ -65,6 +65,7 @@ h2. Third-party articles and tutorials
 * (Italian) "Scaricare il contenuto di una cartella SkyDrive con Firefox e MozRepl":http://blog.upyou.it/2009/09/08/scaricare-il-contenuto-di-una-cartella-skydrive-con-firefox-e-mozrepl-635.html
 * "Interactive HTML development in Emacs":http://people.internetconnection.net/2009/02/interactive-html-development-in-emacs/ - Refresh an HTML a page in firefox as you type it in Emacs
 * "Lightweight MozRepl + Vim integration: Refresh Firefox, and restore scroll position on Vim save!":http://groups.google.com/group/mozlab/browse_thread/thread/749ad1250bf8ef81
+* (video) "Browsing the web with Arduino and MozRepl":http://www.youtube-nocookie.com/watch?v=lnFfrB0D_Dc (awesome)
 
 
 h2. Support
