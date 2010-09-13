@@ -1,5 +1,5 @@
-Download "chrome://mozrepl/content/javascript.el":chrome://mozlab/content/mozrepl/javascript.el and 
-"chrome://mozrepl/content/moz.el":chrome://mozrepl/content/moz.el and place them somewhere in Emacs' @load-path@.  Alternatively, place them in any directory (e.g. "/home/user/emacsfiles") then add that directory to the @load-path@, as follows:
+Download "javascript.el":http://github.com/bard/mozrepl/tree/master/chrome%2Fcontent%2Fjavascript.el?raw=true and 
+"moz.el":http://github.com/bard/mozrepl/tree/master/chrome%2Fcontent%2Fmoz.el?raw=true and place them somewhere in Emacs' @load-path@.  Alternatively, place them in any directory (e.g. "/home/user/emacsfiles") then add that directory to the @load-path@, as follows:
 
 <pre>
 <code>
