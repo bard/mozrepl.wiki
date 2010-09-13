@@ -43,7 +43,7 @@ defineInteractor('screenshot', {
             repl.quit();
         }, true);
 
-        var url = decodeURIComponent(path.slice(1)); // "/http://www.google.com" -> "http://www.google.com"
+        var url = decodeURIComponent(path.match(/\/screenshot\/(.*$)/)[1]); // "/screenshot/http://www.google.com" -> "http://www.google.com"
         browser.loadURI(url);
     },
 
