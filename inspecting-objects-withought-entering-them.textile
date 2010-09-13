@@ -62,13 +62,15 @@ function grabStop(){
 }
 grabStop.doc = "Stops grabbing objects";
 </code>
+</pre>
 
 After you can connect with mozrepl as you usually do and type somthing like this in console 
 
+<pre>
 <code>
 repl> var suspect = repl.grab();
 </code>
-
+</pre>
 after click any palce in the window and it will blink the way it does in dom inspector. Now you can access the object you just pointed like this:
 
 <code>
