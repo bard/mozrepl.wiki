@@ -1,8 +1,8 @@
 By default, MozRepl listens for JavaScript code, evaluates it, and prints the result of the evaluation.
 
-An experimental feature allows you to replace this scheme with your own, so that you can listen for any kind of input and return results in any format you want, while still operating inside the XUL application and the @repl@ object.
+An experimental feature allows you to replace this scheme, listen for any kind of input and return results in any format you want, while still operating inside the @repl@ object and the XUL application.
 
-As an example, try the following toy inspector.
+As an example, try the following toy object inspector.
 
 Create a file (e.g. @/home/user/.mozrepl.js@), copy and paste the content below, and set @extensions.mozrepl.initUrl@ to the file URI (@file:///home/user/.mozrepl.js@).
 
