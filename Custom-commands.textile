@@ -15,12 +15,3 @@ First, set extensions.mozlab.mozrepl.initUrl to @file://localhost/tmp/custom.js@
 </pre>
 
 Every time you start a REPL, you'll be able to read a @repl.startedAt@ property and invoke a @repl.report()@ method.
-
-h2. Library
-
-Feel free to add commands here that can be used in one's MozRepl init file.
-
-* [[Command: Simple DOM Grabber]] - Grab a DOM element by clicking it with the mouse.
-* "Command: DOM Grabber #2":/bard/mozrepl/wikis/inspecting-objects-withought-entering-them - Grab a DOM element by clicking it with the mouse. Also with item highlighting.
-* [[Command: DOM Grabber #3]] - Yet another variant, this time with the current element reported in the title bar and highlighted as mouse moves over it
-* [[Command: getWindows()]] - Return a list of currently opened windows
