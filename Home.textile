@@ -8,3 +8,4 @@
 * [[Related work]]
 * [[Extra commands library]]
 * [[Custom interactors]]
+* [[inspecting objects withought entering it]]
