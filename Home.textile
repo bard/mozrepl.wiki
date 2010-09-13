@@ -1,10 +1,11 @@
 * [[Starting the REPL]]
 * [[Tutorial]]
-* [[Custom commands]]
 * [[Use with Conkeror]]
 * [[Use with XULRunner]]
 * [[Emacs integration]]
 * [[Troubleshooting]]
 * [[Related work]]
-* [[Extra commands library]]
+
+* [[Custom commands]]
+** [[Custom commands library]]
 * [[Custom interactors]]
