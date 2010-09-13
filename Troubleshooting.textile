@@ -18,3 +18,10 @@ Windows 2000 telnet has been reported to have no such option. If that is the cas
 MozRepl: Exception: [Exception... "Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIServerSocket.init]"  nsresult: "0x80004005 (NS_ERROR_FAILURE)"  location: "JS frame :: chrome://mozrepl/content/server.js :: start :: line 95"  data: no]
 </code>
 </pre>
+
+You can also try to diagnose what other program is using MozRepl's default port:
+<pre>
+<code>
+lsof | grep 4242
+</code>
+</pre>
