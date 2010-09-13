@@ -1,5 +1,11 @@
 Download "chrome://mozrepl/content/javascript.el":chrome://mozlab/content/mozrepl/javascript.el and 
-"chrome://mozrepl/content/moz.el":chrome://mozrepl/content/moz.el and place them somewhere in Emacs' @load-path@.
+"chrome://mozrepl/content/moz.el":chrome://mozrepl/content/moz.el and place them somewhere in Emacs' @load-path@.  Alternatively, place them in any directory (e.g. "/home/user/emacsfiles") then add that directory to the @load-path@, as follows:
+
+<pre>
+<code>
+    (add-to-list 'load-path "/home/user/emacsfiles")
+</code>
+</pre>
 
 moz.el contains a major mode for direct interaction in a buffer (as with telnet) and a minor mode for sending code portions or whole files from other buffers.
 
@@ -7,11 +13,11 @@ Add this to your @.emacs@ file:
 
 <pre>
 <code>
-(autoload 'moz-minor-mode "moz" "Mozilla Minor and Inferior Mozilla Modes" t)
+    (autoload 'moz-minor-mode "moz" "Mozilla Minor and Inferior Mozilla Modes" t)
 
-(add-hook 'javascript-mode-hook 'java-custom-setup)
-(defun javascript-custom-setup ()
-  (moz-minor-mode 1))
+    (add-hook 'javascript-mode-hook 'java-custom-setup)
+    (defun javascript-custom-setup ()
+      (moz-minor-mode 1))
 </code>
 </pre>
 
