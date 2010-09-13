@@ -1,4 +1,4 @@
-!http://repo.hyperstruct.net/mozrepl/mozrepl.png! 
+!http://repo.hyperstruct.net/mozrepl/mozrepl.png!
 
 MozRepl lets you program Firefox and other Mozilla-based applications _from the inside_.  Curious? "See how":http://hyperstruct.net/files/mozrepl.swf.
 
@@ -41,15 +41,30 @@ h2. Hacking & customizing
 
 h2. Related work
 
+(If you wrote MozRepl-related modules, connectors, hacks etc., go ahead and add a link.)
+
 * "Fresno":http://hyperstruct.net/2007/7/3/grep-the-web-with-fresno-a-command-line-for-firefox - Command-line access to MozRepl
 * "Pluggable Perl Interface":http://search.cpan.org/dist/MozRepl/
 * ".NET MozRepl connector":http://www.codeplex.com/mozReplConnector
 * "JsShellServer":https://trac.acceleration.net/JsShellServer - A similar way to connect to Firefox
-* "Interactive HTML development in Emacs":http://people.internetconnection.net/2009/02/interactive-html-development-in-emacs/ - Refresh an HTML a page in firefox as you type it in Emacs
 * "Web Application Attack and Audit Framework":http://w3af.sourceforge.net/ - Apparently uses MozRepl
-* "Controlling Firefox 3 from Emacs using a moz-repl interface":http://www.youtube.com/watch?v=v78HRi-J2ek - YouTube video
 
 
-h2. Around the web
+h2. Third-party articles and tutorials
 
-* "An introduction to MozRepl (in Italian) by Stefano Angaran":http://blog.upyou.it/2009/09/03/ancora-sullautomatizzazione-di-firefox-mozrepl-e-javascript/
+(Did you write any docs about MozRepl?  Feel free to link it from here.)
+
+* "Fetching Android Market Stats with Python, MozRepl, and BeautifulSoup":http://www.craigethomas.com/blog/2009/04/get-android-market-stats-with-python-mozrepl-and-beautifulsoup/
+* "MozRepl is the most exciting Firefox extension I have ever seen":http://paddymullen.com/2008/11/22/mozrepl-is-the-most-exciting-firefox-extension-i-have-ever-seen/
+* (video) "Controlling Firefox 3 from Emacs using a moz-repl interface":http://www.youtube.com/watch?v=v78HRi-J2ek
+* (Italian) "Ancora sull'automatizzazione di Firefox: MozRepl e JavaScript":http://blog.upyou.it/2009/09/03/ancora-sullautomatizzazione-di-firefox-mozrepl-e-javascript-628.html
+* (Italian) "MozRepl per non-Emacs users":http://xulit.org/blogs/rpl/2009/9/28/mozrepl-for-nonemacs-users-0
+* (Italian) "Scaricare il contenuto di una cartella SkyDrive con Firefox e MozRepl":http://blog.upyou.it/2009/09/08/scaricare-il-contenuto-di-una-cartella-skydrive-con-firefox-e-mozrepl-635.html
+* "Interactive HTML development in Emacs":http://people.internetconnection.net/2009/02/interactive-html-development-in-emacs/ - Refresh an HTML a page in firefox as you type it in Emacs
+
+
+h2. Support
+
+Questions?  For community support please post to the "mailing list":http://groups.google.com/group/mozlab.
+
+For commercial one-on-one support, training, and software customization, please "contact the author":http://hyperstruct.net/contact directly.  _Please note that due to time constraints and other commitments I am no longer able to reply to individual queries outside of contract work.  Thank you for your understanding._
