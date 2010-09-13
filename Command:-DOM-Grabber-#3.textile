@@ -1,3 +1,5 @@
+Grabs a XUL element on mouse click.  Element under mouse is highlighted and reported in the title bar.
+
 h2. Usage
 
 <pre>
