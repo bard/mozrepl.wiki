@@ -26,7 +26,7 @@ If you're on Linux or some other Unix variant, you can use @rlwrap@ to get comma
 
 <pre>
 <code>
-    $ rlwrap telnet 4242
+    $ rlwrap telnet localhost 4242
 </code>
 </pre>
 
