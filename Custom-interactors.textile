@@ -8,55 +8,54 @@ Create a file (e.g. @/home/user/.mozrepl.js@), copy and paste the content below,
 
 <pre>
 <code>
-    interactors.inspect = {
-        onStart: function() {
-            this._prompt();
+    defineInteractor('inspect', {
+        onStart: function(repl) {
         },
     
-        getPrompt: function() {
-            return '\nLocation: ' + represent(this._workContext) + '\ni> ';
+        getPrompt: function(repl) {
+            return '\nLocation: ' + represent(repl._workContext) + '\ni> ';
         },
     
-        handleInput:  function(input) {
+        handleInput: function(repl, input) {
             var [command, arg] = input.replace(/^\s+|\s+$/g, '').split(/\s+/, 2);
     
             switch(command) {
             case 'q':
-                this.setInteractor('javascript');
+                repl.setInteractor('javascript');
                 break;
     
             case 'l':
-                this.look();
+                repl.look();
                 break;
     
             case 's':
-                this.print(this._workContext[arg].toString());
+                repl.print((arg ? repl._workContext : repl._workContext).toString());
                 break;
     
             case 'e':
-                this.enter(this._workContext[arg]);
+                repl.enter(repl._workContext[arg]);
                 break;
     
             case 'b':
-                this.back();
+                repl.back();
                 break;
     
             case 'h':
-                this.print('l        : look around in current context');
-                this.print('e <name> : enter object pointed to by <name>');
-                this.print('s <name> : show object poined by <name> using toString()');
-                this.print('b        : go back to previous context');
-                this.print('h        : this help text');
-                this.print('q        : quit inspector, go back to javascript interactor');
+                repl.print('l        : look around in current context');
+                repl.print('e <name> : enter object pointed to by <name>');
+                repl.print('s <name> : show object poined by <name> using toString()');
+                repl.print('b        : go back to previous context');
+                repl.print('h        : this help text');
+                repl.print('q        : quit inspector, go back to javascript interactor');
                 break;
     
             default:
-                this.print('Uknown command.');
+                repl.print('Uknown command.');
                 break;
             }
-            this._prompt();
+            repl._prompt();
         }
-    };
+    });
 </code>
 </pre>
 
@@ -95,8 +94,7 @@ You can also make a custom interactor the default one by setting the @extensions
 
 h2. Caveats
 
-# Interactors' methods get executed in the context of the @repl@ object!  This means you can access all its other methods via @this.meth()@ (e.g.@this.print()@, @this._prompt()@) but it also means that you can mess with its internal state. Careful!
-# The current implementation is experimental, it can --  and probably will -- change.
+# The current implementation is experimental, it can --  and will -- change.
 
 
 h2. Where to go from here?
