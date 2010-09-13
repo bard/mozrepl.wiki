@@ -1,0 +1,12 @@
+"Conkeror":http://conkeror.mozdev.org/ brings Emacs-style keybindings and mouse independence to everyday surfing sessions in Firefox. To use MozRepl in Conkeror, add the following to its RC file:
+
+<pre>
+<code>
+    Components
+        .classes['@hyperstruct.net/mozlab/mozrepl;1']
+        .getService(Components.interfaces.nsIMozRepl)
+        .start(4242);
+</code>
+</pre>
+
+More information on Conkeror: "Firefox for Emacs Users, Part I":http://bc.tech.coop/blog/060529.html and "Part 2":http://bc.tech.coop/blog/060603.html.
