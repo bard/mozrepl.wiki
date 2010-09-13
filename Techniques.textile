@@ -11,7 +11,7 @@ function foo(xulElement) {
     // ...
 }
 
-// ooops! the alert only shows us 'local name: ' and nothing after it,
+// uhm! the alert only shows us 'local name: ' and nothing after it,
 // meaning that xulElement.localName is undefined.  what is
 // xulElement, then?
 
@@ -24,7 +24,7 @@ function foo(xulElement) {
 </code>
 </pre>
 
-This quickly gets time-consuming if getting to run @foo()@ again requires a restart and lots of setup.  Instead, do:
+This quickly gets time-consuming if running @foo()@ again requires a restart and lots of setup.  Instead, do:
 
 <pre>
 <code>
