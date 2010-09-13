@@ -1,3 +1,5 @@
+h2. What are they
+
 New commands can be added to the REPL through an initialization file. Go to the about:config URL, find extensions.mozlab.mozrepl.initUrl, and set this value to a local URL (chrome:// or file://). The URL contents will be loaded in the REPL. Example:
 
 First, set extensions.mozlab.mozrepl.initUrl to @file://localhost/tmp/custom.js@, then Create a @/tmp/custom.js@ file with the following content: 
@@ -13,3 +15,10 @@ First, set extensions.mozlab.mozrepl.initUrl to @file://localhost/tmp/custom.js@
 </pre>
 
 Every time you start a REPL, you'll be able to read a @repl.startedAt@ property and invoke a @repl.report()@ method.
+
+h2. Library
+
+Feel free to add commands here that can be used in one's MozRepl init file.
+
+* [[Command: Simple DOM Grabber]] Grab a DOM element by clicking it with the mouse.
+* "Command: DOM Grabber #2":/bard/mozrepl/wikis/inspecting-objects-withought-entering-them Grab a DOM element by clicking it with the mouse. Also with item highlighting.
