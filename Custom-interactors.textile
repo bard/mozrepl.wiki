@@ -94,7 +94,7 @@ You can also make a custom interactor the default one by setting the @extensions
 
 h2. Caveats
 
-# The current implementation is experimental, it can (and will) change.
+The current implementation is experimental, it can (and will) change.
 
 
 h2. Where to go from here?
