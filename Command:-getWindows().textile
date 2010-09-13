@@ -15,7 +15,7 @@ function getWindows() {
         .getService(Ci.nsIWindowMediator).getEnumerator('');
     var windows = [];
     while(windowEnum.hasMoreElements())
-        windows.push(.getNext())
+        windows.push(windowEnum.getNext())
 
     return windows;
 }
