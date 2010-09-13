@@ -66,7 +66,8 @@ Then connect to the REPL and try the following:
 <code>
     repl> repl.setInteractor('inspect')
     Location: [object ChromeWindow] — {repl: {…}, NS_ASSERT: function() {…}, 
-location: {…}, PluralForm: {…}, DownloadUtils: {…}, __SSi: "window1222382445235", statusBar: {…}, ...}
+location: {…}, PluralForm: {…}, DownloadUtils: {…}, __SSi: "window1222382445235", 
+statusBar: {…}, ...}
     i> h
     l        : look around in current context
     e <name> : enter object pointed to by <name>
@@ -76,7 +77,8 @@ location: {…}, PluralForm: {…}, DownloadUtils: {…}, __SSi: "window12223824
     q        : quit inspector, go back to javascript interactor
 
     Location: [object ChromeWindow] — {repl: {…}, NS_ASSERT: function() {…}, 
-location: {…}, PluralForm: {…}, DownloadUtils: {…}, __SSi: "window1222382445235", statusBar: {…}, ...}
+location: {…}, PluralForm: {…}, DownloadUtils: {…}, __SSi: "window1222382445235", 
+statusBar: {…}, ...}
     i> s BrowserHome
     function BrowserHome() {
         var homePage = gHomeButton.getHomePage();
