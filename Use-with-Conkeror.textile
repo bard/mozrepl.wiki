@@ -14,13 +14,14 @@ if ('@hyperstruct.net/mozlab/mozrepl;1' in Cc) {
 </pre>
 
 or: (restart will be necessary)
+
 <pre>
 <code>
 user_pref('extensions.mozrepl.autoStart', true);
 </code>
 </pre>
 
-or:
+or, for one time use:
 
 <pre>
 <code>
