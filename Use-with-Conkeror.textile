@@ -1,4 +1,4 @@
-To use MozRepl in "Conkeror":http://conkeror.org/ , add the following to its RC file:
+To use MozRepl in "Conkeror":http://conkeror.org/ , add the following to your .conkerorrc:
 
 <pre>
 <code>
@@ -10,5 +10,19 @@ if ('@hyperstruct.net/mozlab/mozrepl;1' in Cc) {
   if (! mozrepl.isActive())
     mozrepl.start(4242);
 }
+</code>
+</pre>
+
+or: (restart will be necessary)
+<pre>
+<code>
+user_pref('extensions.mozrepl.autoStart', true);
+</code>
+</pre>
+
+or run once from the command line:
+<pre>
+<code>
+conkeror -repl
 </code>
 </pre>
