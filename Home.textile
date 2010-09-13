@@ -1,3 +1,5 @@
+MozRepl lets you program Firefox and other Mozilla-based applications _from the inside_.  Curious? "Watch how":http://hyperstruct.net/files/mozrepl.swf.
+
 h2. How to use
 
 * [[Starting the REPL]]
