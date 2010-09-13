@@ -14,16 +14,19 @@ h2. How to use
 * [[Troubleshooting]]
 * [[Techniques]]
 
+
 h2. Platform and IDE integration
 
-* [[Use with Conkeror]]
 * [[Use with XULRunner]]
 * [[Emacs integration]]
+* [[Use with Conkeror]]
+
 
 h2. Hacking & customizing
 
 * [[Custom commands]]
 * [[Custom interactors]]
+
 
 h2. Misc
 
