@@ -15,7 +15,7 @@ Add this to your @.emacs@ file:
 <code>
     (autoload 'moz-minor-mode "moz" "Mozilla Minor and Inferior Mozilla Modes" t)
 
-    (add-hook 'javascript-mode-hook 'java-custom-setup)
+    (add-hook 'javascript-mode-hook 'javascript-custom-setup)
     (defun javascript-custom-setup ()
       (moz-minor-mode 1))
 </code>
