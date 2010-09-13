@@ -6,6 +6,7 @@ h2. Installation
 
 * "MozRepl 0.2 - release":http://repo.hyperstruct.net/mozrepl/0.2/mozrepl.xpi
 * "MozRepl - development branch":http://repo.hyperstruct.net/mozrepl/devel/mozrepl.xpi
+
 To install in Firefox, just click on one of the links above.
 
 To install in XULRunner: Right-click -> "Save Link As..." then save in your extensions/ directory.  See below for XULRunner-specific instructions.
