@@ -27,3 +27,26 @@ or:
 conkeror -repl
 </code>
 </pre>
+
+h2. Setting up the repl environment
+
+When hacking Conkeor, you will probably want MozRepl to automatically enter Conkeror's application context at startup.  To do this, first make a file called <code>~/.mozrepl.js</code> which contains the following:
+
+<pre>
+<code>
+var conkeror = Cc["@conkeror.mozdev.org/application;1"]
+    .getService().wrappedJSObject;
+this.enter(conkeror);
+</code>
+</pre>
+
+Then put the following code in your <code>~/.conkerorrc</code>:
+
+<pre>
+<code>
+let (mozrepl_init = get_home_directory()) {
+    mozrepl_init.appendRelativePath(".mozrepl.js");
+    session_pref('extensions.mozrepl.initUrl', make_uri(mozrepl_init).spec);
+}
+</code>
+</pre>
