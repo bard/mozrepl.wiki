@@ -31,8 +31,10 @@ h2. Platform and IDE integration
 
 h2. Hacking & customizing
 
-* [[Custom commands]]
-* [[Custom interactors]]
+* [[Custom commands]], an introduction
+* [[Custom commands library]]
+* [[Custom interactors]], an introduction
+* [[Custom interactors library]]
 
 
 h2. Misc
