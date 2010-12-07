@@ -174,9 +174,9 @@ function peek(at, depth, re, typeRe) {
 function typeOf(x) {
   var k, t = null == x ? null === x ? 'null' : 'undefined' : typeof x;
   if ('function' === t)
-    return /\{\[native code\]\}$/.test(x.toSource()) ? 'native ' + t : t;
+    return /\{\x5Bnative code\x5D\}$/.test(x.toSource()) ? 'native ' + t : t;
   if ('object' !== t || !(k = Object.prototype.toString.call(x)) ||
-      !(k = /^\[object (.*)\]$/.exec(k)) || !(k = k[1]))
+      !(k = /^\x5Bobject (.*)\x5D$/.exec(k)) || !(k = k[1]))
     return t; // number, string, null, undefined, super-weird "object"s
   // /^(Array|Object|RegExp)$/.test(k) ? k :
   return t +' '+ k; // typed objects
