@@ -99,8 +99,7 @@ The peek command (and its helper family of aliases for some common RegExp filter
 
 h2. Code
 
-<pre>
-<code>
+```js
 // Prints all the direct (or prototype chain to the `depth`:ed level) properties
 // of "at" in the repl, optionally matching regexp `re` only -- ordered by type.
 function peek(at, depth, re, typeRe) {
@@ -215,5 +214,4 @@ function peekFn(o, depth, re) {
 function peekNative(o, depth, re) {
   peek(o, depth || 0, re, /^native function$/);
 }
-</code>
-</pre>
+```
