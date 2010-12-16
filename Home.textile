@@ -4,6 +4,7 @@ MozRepl lets you program Firefox and other Mozilla-based applications _from the 
 
 h2. Installation
 
+* "MozRepl 1.1beta1":https://addons.mozilla.org/en-US/firefox/addon/264678/ (Firefox 4.0 / Firefox Mobile 4.0)
 * "MozRepl 1.0 - release":http://repo.hyperstruct.net/mozrepl/1.0/mozrepl.xpi
 * "MozRepl - development branch":http://repo.hyperstruct.net/mozrepl/devel/mozrepl.xpi
 
