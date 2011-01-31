@@ -74,4 +74,4 @@ h2. Support
 
 Questions?  For community support please post to the "mailing list":http://groups.google.com/group/mozlab.  The mailing list is about *MozRepl-specific issues only*, for questions about programming on the Mozilla platform post to the appropriate "mozilla.dev group":http://groups.google.com/groups/dir?lnk=srgmt&q=mozilla.dev
 
-For commercial one-on-one support, training, and software customization, please "contact the author":http://hyperstruct.net/contact.  "Übersetzung Deutsch Englisch":http://www.profischnell.com/uebersetzung/uebersetzung-deutsch-englisch.html/
+For commercial one-on-one support, training, and software customization, please "contact the author":http://hyperstruct.net/contact.  "Übersetzung Deutsch Englisch":http://www.profischnell.com/uebersetzung/uebersetzung-deutsch-englisch.html
