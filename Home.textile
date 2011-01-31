@@ -44,7 +44,7 @@ h2. Related work
 
 (If you wrote MozRepl-related modules, connectors, hacks etc., go ahead and add a link.)
 
-* "Fresno":http://hyperstruct.net/2007/7/3/grep-the-web-with-fresno-a-command-line-for-firefox - Command-line access to MozRepl
+* "Fresno":http://hyperstruct.net/2007/7/3/grep-the-web-with-fresno-a-command-line-for-firefox - Command-line access to MozRepl "Übersetzung":http://www.profischnell.com "Übersetzungsagentur":http://www.profi-fachuebersetzung.de
 * "Pluggable Perl Interface":http://search.cpan.org/dist/MozRepl/
 * "MozRepl::RemoteObject":http://search.cpan.org/dist/MozRepl-RemoteObject/ - Treat Javascript objects like Perl objects
 * "WWW::Mechanize::FireFox":http://search.cpan.org/dist/WWW-Mechanize-Firefox/ - Web automation with FireFox driven through Perl
