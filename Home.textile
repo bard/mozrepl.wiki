@@ -40,9 +40,9 @@ h2. Hacking & customizing
 * [[Custom interactors library]]
 
 
-h2. Related work
+h2. Related work 
 
-(If you wrote MozRepl-related modules, connectors, hacks etc., go ahead and add a link.)
+(If you wrote MozRepl-related modules, connectors, hacks etc., go "last minute":http://www.odlotowewakacje.com "turcja last minute":http://www.odlotowewakacje.com/oferty/turcja/ ahead and add a link.)
 
 * "Fresno":http://hyperstruct.net/2007/7/3/grep-the-web-with-fresno-a-command-line-for-firefox - Command-line access to MozRepl "Übersetzung":http://www.profischnell.com "Übersetzungsagentur":http://www.profi-fachuebersetzung.de
 * "Pluggable Perl Interface":http://search.cpan.org/dist/MozRepl/
