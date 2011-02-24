@@ -42,9 +42,9 @@ h2. Hacking & customizing
 
 h2. Related work 
 
-(If you wrote MozRepl-related modules, connectors, hacks etc., go "last minute":http://www.odlotowewakacje.com "turcja last minute":http://www.odlotowewakacje.com/oferty/turcja/ ahead and add a link.)
+(If you wrote MozRepl-related modules, connectors, hacks etc., go ahead and add a link.)
 
-* "Fresno":http://hyperstruct.net/2007/7/3/grep-the-web-with-fresno-a-command-line-for-firefox - Command-line access to MozRepl "Übersetzung":http://www.profischnell.com "Übersetzungsagentur":http://www.profi-fachuebersetzung.de
+* "Fresno":http://hyperstruct.net/2007/7/3/grep-the-web-with-fresno-a-command-line-for-firefox - Command-line access to MozRepl
 * "Pluggable Perl Interface":http://search.cpan.org/dist/MozRepl/
 * "MozRepl::RemoteObject":http://search.cpan.org/dist/MozRepl-RemoteObject/ - Treat Javascript objects like Perl objects
 * "WWW::Mechanize::FireFox":http://search.cpan.org/dist/WWW-Mechanize-Firefox/ - Web automation with FireFox driven through Perl
@@ -67,7 +67,7 @@ h2. Third-party articles and tutorials
 * "Interactive HTML development in Emacs":http://people.internetconnection.net/2009/02/interactive-html-development-in-emacs/ - Refresh an HTML a page in firefox as you type it in Emacs
 * "Lightweight MozRepl + Vim integration: Refresh Firefox, and restore scroll position on Vim save!":http://groups.google.com/group/mozlab/browse_thread/thread/749ad1250bf8ef81
 * (video) "Browsing the web with Arduino and MozRepl":http://www.youtube-nocookie.com/watch?v=lnFfrB0D_Dc (awesome)
-* "MozRepl Tools":http://github.com/jlbfalcao/mozrepl_tools#readme - Reload css or js (and Ext.component) through your editor. "soccer picks":http://soccerpunt.com    "tila tequila uncorked":http://www.soft-galleries.com/tila/  
+* "MozRepl Tools":http://github.com/jlbfalcao/mozrepl_tools#readme - Reload css or js (and Ext.component) through your editor.
 * "Peeking inside FireFox using MozRepl":http://www.codediesel.com/tools/peeking-inside-firefox-using-mozrepl/ - Connecting to MozRepl with PHP
 
 h2. Support
