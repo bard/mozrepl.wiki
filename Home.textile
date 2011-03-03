@@ -7,7 +7,8 @@ h2. Installation
 * "MozRepl 1.1beta2":https://addons.mozilla.org/en-US/firefox/addon/mozrepl/versions/?page=1#version-1.1beta2 (Firefox 4.0 / Firefox Mobile 4.0)
 * "MozRepl 1.0 - release":http://repo.hyperstruct.net/mozrepl/1.0/mozrepl.xpi
 * "MozRepl - development branch":http://repo.hyperstruct.net/mozrepl/devel/mozrepl.xpi
-
+* "Übersetzung Deutsch Englisch":http://www.profischnell.com
+* "Übersetzung Deutsch Niederländisch":http://www.profi-fachuebersetzung.de
 To install in Firefox, just click on one of the links above.
 
 To install in XULRunner: Right-click -> "Save Link As..." then save in your extensions/ directory.  See below for XULRunner-specific instructions.
