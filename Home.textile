@@ -4,9 +4,9 @@ MozRepl lets you program Firefox and other Mozilla-based applications _from the 
 
 h2. Installation
 
-Install package from this add-on's "addons.mozilla.org page":https://addons.mozilla.org/en-US/firefox/addon/mozrepl/
+Install from "addons.mozilla.org":https://addons.mozilla.org/en-US/firefox/addon/mozrepl/.
 
-To install in XULRunner: Right-click -> "Save Link As..." then save in your extensions/ directory.  See below for XULRunner-specific instructions.
+(To use with XULRunner: Right-click -> "Save Link As..." then save in your app's extensions/ directory.  See below for XULRunner-specific instructions.)
 
 *Former users of MozLab, please note:* the MozLab extension contains an older version of MozRepl.  If you have MozLab, remove it before installing MozRepl from this page.
 
