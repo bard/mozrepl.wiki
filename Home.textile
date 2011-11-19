@@ -1,20 +1,14 @@
-!http://repo.hyperstruct.net/mozrepl/mozrepl.png!
+!https://github.com/bard/mozrepl/raw/master/logo.png!
 
 MozRepl lets you program Firefox and other Mozilla-based applications _from the inside_.  Curious? "See how":http://www.youtube.com/watch?v=5RSnHN6S52c.
 
 h2. Installation
 
-* "MozRepl 1.1beta2":https://addons.mozilla.org/en-US/firefox/addon/mozrepl/versions/?page=1#version-1.1beta2 (Firefox 4.0 / Firefox Mobile 4.0)
-* "MozRepl 1.0 - release":http://repo.hyperstruct.net/mozrepl/1.0/mozrepl.xpi
-* "MozRepl - development branch":http://repo.hyperstruct.net/mozrepl/devel/mozrepl.xpi
-
-To install in Firefox, just click on one of the links above.
+Install package from this add-on's "addons.mozilla.org page":https://addons.mozilla.org/en-US/firefox/addon/mozrepl/
 
 To install in XULRunner: Right-click -> "Save Link As..." then save in your extensions/ directory.  See below for XULRunner-specific instructions.
 
 *Former users of MozLab, please note:* the MozLab extension contains an older version of MozRepl.  If you have MozLab, remove it before installing MozRepl from this page.
-
-The development branch tracks development more closely and as a result can be less stable.
 
 
 h2. How to use
