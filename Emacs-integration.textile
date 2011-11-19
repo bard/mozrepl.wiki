@@ -20,8 +20,7 @@ Add this to your @.emacs@ file:
 </code>
 </pre>
 
-Restart Emacs, and every time you open a Javascript file, you will now
-have the following keybindings available:
+Restart Emacs, and every time you open a Javascript file, you will now have the following keybindings available:
 
 * @C-c C-s@: open a MozRepl interaction buffer and switch to it
 * @C-c C-l@: save the current buffer and load it in MozRepl
@@ -35,5 +34,4 @@ In the interaction buffer:
 
 h2. Tips & tricks
 
-The "predictive abbreviation mode":http://homepages.cs.ncl.ac.uk/phillip.lord/download/emacs/pabbrev.el 
-is very handy when working in Javascript source buffers.
+The "predictive abbreviation mode":http://homepages.cs.ncl.ac.uk/phillip.lord/download/emacs/pabbrev.el is very handy when working in Javascript source buffers.
