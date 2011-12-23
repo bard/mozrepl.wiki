@@ -10,6 +10,4 @@ You can optionally specify a port number after the @-repl@ switch, otherwise the
 
 If you get tired of typing @-repl@ on the command line, you can also set the @extensions.mozrepl.autoStart@ preference to @true@.
 
-
-***
-This same technique works for Thunderbird, and (probably) any other Mozilla-based products that support extensions.
+*Note:* This technique also works for Thunderbird, and (probably) any other Mozilla-based product that supports extensions.
