@@ -21,7 +21,7 @@ h2. How to use
 
 h2. Platform and IDE integration
 
-* [[Use with XULRunner]]
+* [[Use with XULRunner]] (or Thunderbird, etc.)
 * [[Emacs integration]]
 * [[Use with Conkeror]]
 
