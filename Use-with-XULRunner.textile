@@ -9,3 +9,7 @@ Simply put MozRepl XPI package under your application's @extension/@ directory a
 You can optionally specify a port number after the @-repl@ switch, otherwise the default 4242 will be used.
 
 If you get tired of typing @-repl@ on the command line, you can also set the @extensions.mozrepl.autoStart@ preference to @true@.
+
+
+***
+This same technique works for Thunderbird, and (probably) any other Mozilla-based products that support extensions.
