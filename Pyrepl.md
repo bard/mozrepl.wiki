@@ -20,7 +20,7 @@ class Mozrepl(object):
 		del self.t
 	
 	def js(self, command):
-		self.t.write(command.encode() + "\n")
+		self.t.write(command.encode() + b"\n")
 		return self.t.read_until(self.prompt).decode()
 ```
 
