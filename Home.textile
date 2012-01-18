@@ -43,9 +43,9 @@ h2. Related work
 * "MozRepl::RemoteObject":http://search.cpan.org/dist/MozRepl-RemoteObject/ - Treat Javascript objects like Perl objects
 * "WWW::Mechanize::FireFox":http://search.cpan.org/dist/WWW-Mechanize-Firefox/ - Web automation with FireFox driven through Perl
 * ".NET MozRepl connector":http://www.codeplex.com/mozReplConnector
+* [[PyRepl]] - In the works. Check the wiki page for an approach
 * "JsShellServer":https://trac.acceleration.net/JsShellServer - A similar way to connect to Firefox
 * "Web Application Attack and Audit Framework":http://w3af.sourceforge.net/ - Apparently uses MozRepl
-
 
 h2. Third-party articles and tutorials
 
