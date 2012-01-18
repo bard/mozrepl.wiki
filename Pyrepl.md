@@ -1,6 +1,9 @@
 I’m currently working on PyRepl. Since many of my project never see the light of the day, i present you the approach and skeleton of it: The finished project would have many convenience functions built around the `js` function.
 
 ```python
+import sys, re
+from telnetlib import Telnet
+
 class Mozrepl(object):
 	def __init__(self, ip="127.0.0.1", port=4242):
 		self.ip = ip
