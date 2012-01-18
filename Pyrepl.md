@@ -1,4 +1,4 @@
-I’m currently working on PyRepl. Since many of my project never see the light of the day, i present you the approach and skeleton of it: Th finished project would have many convenience functions built around the `js` function.
+I’m currently working on PyRepl. Since many of my project never see the light of the day, i present you the approach and skeleton of it: The finished project would have many convenience functions built around the `js` function.
 
 ```python
 class Mozrepl(object):
@@ -20,7 +20,7 @@ class Mozrepl(object):
 		del self.t
 	
 	def js(self, command):
-		self.t.write(bytes(command+"\n", "utf-8"))
+		self.t.write(command.encode() + "\n")
 		return self.t.read_until(self.prompt).decode()
 ```
 
