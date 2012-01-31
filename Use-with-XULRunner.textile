@@ -1,4 +1,4 @@
-Simply put MozRepl XPI package under your application's @extension/@ directory and launch the application like this:
+Simply put MozRepl XPI package under your application's @extensions/@ directory (ensuring that the expanded xpi's directory or the .xpi filename matches its @em:id@ in @install.rdf@) and launch the application like this:
 
 <pre>
 <code>
