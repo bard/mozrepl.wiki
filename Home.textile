@@ -51,7 +51,7 @@ h2. Third-party articles and tutorials
 
 (Did you write any docs about MozRepl?  Feel free to link it from here.)
 
-* "Fetching Android Market Stats with Python, MozRepl, and BeautifulSoup" (via wayback machine):http://web.archive.org/web/20100123034744/http://www.craiget.com/2009/04/get-android-market-stats-with-python-mozrepl-and-beautifulsoup/
+* "Fetching Android Market Stats with Python, MozRepl, and BeautifulSoup":http://web.archive.org/web/20100123034744/http://www.craiget.com/2009/04/get-android-market-stats-with-python-mozrepl-and-beautifulsoup/ (via wayback machine)
 * "MozRepl is the most exciting Firefox extension I have ever seen":http://paddymullen.com/2008/11/22/mozrepl-is-the-most-exciting-firefox-extension-i-have-ever-seen/
 * (video) "Controlling Firefox 3 from Emacs using a moz-repl interface":http://www.youtube.com/watch?v=v78HRi-J2ek
 * (Italian) "Ancora sull'automatizzazione di Firefox: MozRepl e JavaScript":http://blog.upyou.it/2009/09/03/ancora-sullautomatizzazione-di-firefox-mozrepl-e-javascript-628.html
