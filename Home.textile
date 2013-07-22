@@ -46,6 +46,7 @@ h2. Related work
 * [[PyRepl]] - In the works. Check the wiki page for an approach
 * "JsShellServer":https://trac.acceleration.net/JsShellServer - A similar way to connect to Firefox
 * "Web Application Attack and Audit Framework":http://w3af.sourceforge.net/ - Apparently uses MozRepl
+* "fireprox":https://github.com/dizzib/fireprox - A simple proxy for MozRepl over HTTP GET using express/nodejs
 
 h2. Third-party articles and tutorials
 
@@ -63,7 +64,6 @@ h2. Third-party articles and tutorials
 * (video) "Browsing the web with Arduino and MozRepl":http://www.youtube-nocookie.com/watch?v=lnFfrB0D_Dc (awesome)
 * "MozRepl Tools":http://github.com/jlbfalcao/mozrepl_tools#readme - Reload css or js (and Ext.component) through your editor.
 * "Peeking inside FireFox using MozRepl":http://www.codediesel.com/tools/peeking-inside-firefox-using-mozrepl/ - Connecting to MozRepl with PHP
-* "fireprox":https://github.com/dizzib/fireprox - A simple proxy for MozRepl over HTTP GET using express/nodejs
 
 h2. Support
 
