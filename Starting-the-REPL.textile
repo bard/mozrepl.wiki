@@ -32,3 +32,17 @@ If you're on Linux or some other Unix variant, you can use @rlwrap@ to get comma
 
 If you're using Emacs, see the [[Emacs integration]] page.
 
+
+h2. Starting on a specific port
+
+To start the repl via the command line on a specific port, execute the following command depending on your platform. 
+<pre>
+<code>
+# OSX
+/Applications/Firefox.app/Contents/MacOS/firefox -profile /path/to/profile/folder -repl -repl 7070
+# Linux
+/usr/bin/firefox -profile /path/to/profile/folder -repl -repl 7070
+</code>
+</pre>
+
+The profile path in the examples above must be a profile that has the mozrepl extension installed.
