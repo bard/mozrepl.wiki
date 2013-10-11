@@ -79,7 +79,7 @@ repl> document.readyState # wait a little while then call document.readyState ag
 repl> document.readyState # wait a little while then call document.readyState again
 "interactive"
 repl> document.readyState # wait a little while then call document.readyState again
-"interactive"
+"complete"
 repl> document.querySelector('html').outerHTML # now fetch the html of the rendered page
 "<html><head>...truncated here</head></html>"
 repl> window.$('html').html() # since we called repl.enter(content) above, global objects defined in the webpage are available inside the repl
