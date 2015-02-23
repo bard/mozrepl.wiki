@@ -173,38 +173,6 @@ You can also mess with the REPL itself:
 
 To find out more about REPL commands, inspect() it, and then use doc() for more specific information.
 
-
-<pre>
-<code>
-  repl> repl.inspect(repl)
-    [...]
-    <object>.back=[function]
-
-    <object>.sayHello=[function]
-        just say hello
-    <object>.module=[object]
-    <object>.util=[object]
-    <object>.setenv=[function]
-        Takes a name and a value and stores them so that they can be later ...
-    <object>.getenv=[function]
-        Given a name, returns a value previously stored via setenv().
-    <object>.pushenv=[function]
-        Takes one or more names of values previously stored via setenv(), a...
-    <object>.popenv=[function]
-        Takes one or more names of values previously pushed via popenv() an...
-    <object>.print=[function]
-        Converts an object to a string and prints the string. Appends a new...
-    [...]
-  repl> repl.doc(repl.print)
-    TYPE: function
-    NAME: print
-    ARGS: data, appendNewline
-</code>
-</pre>
-
-Converts an object to a string and prints the string. Appends a
-newline unless false is given as second parameter.
-
 <pre>
 <code>
   repl> repl.inspect(repl)
@@ -218,7 +186,6 @@ newline unless false is given as second parameter.
         Takes a name and a value and stores them so that they can be later ...
     <object>.getenv=[function]
         Given a name, returns a value previously stored via setenv().
-
     <object>.pushenv=[function]
         Takes one or more names of values previously stored via setenv(), a...
     <object>.popenv=[function]
