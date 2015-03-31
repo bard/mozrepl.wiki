@@ -38,6 +38,7 @@ h2. Related work
 
 (If you wrote MozRepl-related modules, connectors, hacks etc., go ahead and add a link.)
 
+* "pymozrepl":https://pypi.python.org/pypi/mozrepl - Treat Javascript objects like Python objects.
 * "Fresno":http://hyperstruct.net/2007/7/3/grep-the-web-with-fresno-a-command-line-for-firefox - Command-line access to MozRepl
 * "Pluggable Perl Interface":http://search.cpan.org/dist/MozRepl/
 * "MozRepl::RemoteObject":http://search.cpan.org/dist/MozRepl-RemoteObject/ - Treat Javascript objects like Perl objects
