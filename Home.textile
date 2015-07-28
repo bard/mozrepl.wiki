@@ -48,6 +48,7 @@ h2. Related work
 * "JsShellServer":https://trac.acceleration.net/JsShellServer - A similar way to connect to Firefox
 * "Web Application Attack and Audit Framework":http://w3af.sourceforge.net/ - Apparently uses MozRepl
 * "fireprox":https://github.com/dizzib/fireprox - A simple proxy for MozRepl over HTTP GET using express/nodejs
+* "Kommissar":https://github.com/olewhalehunter/kommissar - Interactive browser automation development in Emacs
 
 h2. Third-party articles and tutorials
 
