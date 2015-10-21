@@ -1,4 +1,4 @@
-Go to Firefox Tools menu and select @MozLab@ → @Start MozRepl@. MozRepl is now listening for connections on the default port 4242.
+~~Go to Firefox Tools menu and select @MozLab@ → @Start MozRepl@. MozRepl is now listening for connections on the default port 4242.~~
 
 Open the command shell of your operating system and type: 
 
