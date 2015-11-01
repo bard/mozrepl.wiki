@@ -1,4 +1,4 @@
-Go to Firefox Tools menu (to make it visible, press F10) and select @MozLab@ → @Start MozRepl@. MozRepl is now listening for connections on the default port 4242. Alternatively, use separate Firefox instance as described below in chapter *Starting on specific port*.
+Go to Firefox Tools menu (to make it visible, press F10 or Alt-T - depening on your platform) and select @MozLab@ → @Start MozRepl@. MozRepl is now listening for connections on the default port 4242. Alternatively, use separate Firefox instance as described below in chapter *Starting on specific port*.
 
 See platform notes below for how to start Firefox using the REPL addon.
 
